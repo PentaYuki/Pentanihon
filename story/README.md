@@ -75,6 +75,7 @@ graph TD
 | **35** | [**東京（とうきょう）の青空（あおぞら）と次（つぎ）なる高（たか）みへ（第35話）**<br>*(Bầu Trời Xanh Tokyo & Khát Vọng Chinh Phục Đỉnh Cao Mới (Tập 35))*](./series-01_tap-35_aozora_tokyo.md) | `〜を契機に, 〜限る, 〜とともに, 〜にほかならない` | ✅ Đã phát hành |
 | **36** | [**チームワークと信頼（しんらい）の絆（きずな）（第36話）**<br>*(Tinh Thần Đồng Đội & Sợi Dây Gắn Kết Niềm Tin (Tập 36))*](./series-01_tap-36_aozora_tokyo.md) | `〜に相違ない, 〜からこそ, 〜抜く, 〜を契機に` | ✅ Đã phát hành |
 | **37** | [**深夜（しんや）の危機（きき）と問題（もんだい）解決（かいけつ）（第37話）**<br>*(Khủng Hoảng Lúc Nửa Đêm & Bản Lĩnh Xử Lý Sự Cố (Tập 37))*](./series-01_tap-37_aozora_tokyo.md) | `〜ざるを得ない, 〜末に, 〜どころか, 〜一方（で）` | ✅ Đã phát hành |
+| **38** | [**顧客（こきゃく）への提案（ていあん）と共感（きょうかん）の力（ちから）（第38話）**<br>*(Đề Xuất Dự Án & Sức Mạnh Thấu Cảm Khách Hàng (Tập 38))*](./series-01_tap-38_aozora_tokyo.md) | `〜に応えて, 〜を通じて, 〜にほかならない, 〜限り` | ✅ Đã phát hành |
 
 ---
 
