@@ -1,11 +1,11 @@
 {
-  "total_episodes": 38,
+  "total_episodes": 39,
   "latest_episode": {
-    "ep": 38,
-    "file": "story/series-01_tap-38_aozora_tokyo.md",
-    "filename": "series-01_tap-38_aozora_tokyo.md",
-    "title_jp": "顧客（こきゃく）への提案（ていあん）と共感（きょうかん）の力（ちから）（第38話）",
-    "title_vi": "Đề Xuất Dự Án & Sức Mạnh Thấu Cảm Khách Hàng (Tập 38)",
+    "ep": 39,
+    "file": "story/series-01_tap-39_aozora_tokyo.md",
+    "filename": "series-01_tap-39_aozora_tokyo.md",
+    "title_jp": "失敗（しっぱい）から学（まな）ぶプロフェッショナルの誇（ほこ）り（第39話）",
+    "title_vi": "Học Hỏi Từ Thất Bại & Niềm Tự Hào Chuyên Nghiệp (Tập 39)",
     "quote_jp": "",
     "quote_vi": ""
   },
@@ -16,6 +16,15 @@
     "quote_vi": "Nếu tìm được một căn phòng cách ga 5 phút đi bộ và đón nắng tốt, hãy kiểm tra kỹ tiền cọc và tiền lễ trước khi tính toán thu vén chi tiêu gia đình nhé!"
   },
   "episodes": [
+    {
+      "ep": 39,
+      "file": "story/series-01_tap-39_aozora_tokyo.md",
+      "filename": "series-01_tap-39_aozora_tokyo.md",
+      "title_jp": "失敗（しっぱい）から学（まな）ぶプロフェッショナルの誇（ほこ）り（第39話）",
+      "title_vi": "Học Hỏi Từ Thất Bại & Niềm Tự Hào Chuyên Nghiệp (Tập 39)",
+      "quote_jp": "",
+      "quote_vi": ""
+    },
     {
       "ep": 38,
       "file": "story/series-01_tap-38_aozora_tokyo.md",
