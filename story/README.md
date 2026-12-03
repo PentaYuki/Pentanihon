@@ -77,6 +77,7 @@ graph TD
 | **37** | [**深夜（しんや）の危機（きき）と問題（もんだい）解決（かいけつ）（第37話）**<br>*(Khủng Hoảng Lúc Nửa Đêm & Bản Lĩnh Xử Lý Sự Cố (Tập 37))*](./series-01_tap-37_aozora_tokyo.md) | `〜ざるを得ない, 〜末に, 〜どころか, 〜一方（で）` | ✅ Đã phát hành |
 | **38** | [**顧客（こきゃく）への提案（ていあん）と共感（きょうかん）の力（ちから）（第38話）**<br>*(Đề Xuất Dự Án & Sức Mạnh Thấu Cảm Khách Hàng (Tập 38))*](./series-01_tap-38_aozora_tokyo.md) | `〜に応えて, 〜を通じて, 〜にほかならない, 〜限り` | ✅ Đã phát hành |
 | **39** | [**失敗（しっぱい）から学（まな）ぶプロフェッショナルの誇（ほこ）り（第39話）**<br>*(Học Hỏi Từ Thất Bại & Niềm Tự Hào Chuyên Nghiệp (Tập 39))*](./series-01_tap-39_aozora_tokyo.md) | `〜まい, 〜てたまらない, 〜のみならず, 〜を込めて` | ✅ Đã phát hành |
+| **40** | [**神保町（じんぼうちょう）の週末（しゅうまつ）と未来（みらい）への語（かた）らい（第40話）**<br>*(Cuối Tuần Ở Jimbocho & Cuộc Trò Chuyện Về Tương Lai (Tập 40))*](./series-01_tap-40_aozora_tokyo.md) | `〜つつある, 〜にすぎない, 〜ものなら, 〜からには` | ✅ Đã phát hành |
 
 ---
 
