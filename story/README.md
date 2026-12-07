@@ -81,6 +81,7 @@ graph TD
 | **41** | [**アオイの挑戦（ちょうせん）と仲間（なかま）の温（あたた）かい応援（おうえん）（第41話）**<br>*(Thử Thách Của Aoi & Sự Tiếp Sức Ấm Áp Của Đồng Đội (Tập 41))*](./series-01_tap-41_aozora_tokyo.md) | `〜に違いない, 〜に際して, 〜やまない, 〜かねない` | ✅ Đã phát hành |
 | **42** | [**東京（とうきょう）の青空（あおぞら）と次（つぎ）なる高（たか）みへ（第42話）**<br>*(Bầu Trời Xanh Tokyo & Khát Vọng Chinh Phục Đỉnh Cao Mới (Tập 42))*](./series-01_tap-42_aozora_tokyo.md) | `〜を契機に, 〜限る, 〜とともに, 〜にほかならない` | ✅ Đã phát hành |
 | **43** | [**チームワークと信頼（しんらい）の絆（きずな）（第43話）**<br>*(Tinh Thần Đồng Đội & Sợi Dây Gắn Kết Niềm Tin (Tập 43))*](./series-01_tap-43_aozora_tokyo.md) | `〜に相違ない, 〜からこそ, 〜抜く, 〜を契機に` | ✅ Đã phát hành |
+| **44** | [**深夜（しんや）の危機（きき）と問題（もんだい）解決（かいけつ）（第44話）**<br>*(Khủng Hoảng Lúc Nửa Đêm & Bản Lĩnh Xử Lý Sự Cố (Tập 44))*](./series-01_tap-44_aozora_tokyo.md) | `〜ざるを得ない, 〜末に, 〜どころか, 〜一方（で）` | ✅ Đã phát hành |
 
 ---
 
