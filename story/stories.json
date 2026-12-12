@@ -1,11 +1,11 @@
 {
-  "total_episodes": 48,
+  "total_episodes": 49,
   "latest_episode": {
-    "ep": 48,
-    "file": "story/series-01_tap-48_aozora_tokyo.md",
-    "filename": "series-01_tap-48_aozora_tokyo.md",
-    "title_jp": "アオイの挑戦（ちょうせん）と仲間（なかま）の温（あたた）かい応援（おうえん）（第48話）",
-    "title_vi": "Thử Thách Của Aoi & Sự Tiếp Sức Ấm Áp Của Đồng Đội (Tập 48)",
+    "ep": 49,
+    "file": "story/series-01_tap-49_aozora_tokyo.md",
+    "filename": "series-01_tap-49_aozora_tokyo.md",
+    "title_jp": "東京（とうきょう）の青空（あおぞら）と次（つぎ）なる高（たか）みへ（第49話）",
+    "title_vi": "Bầu Trời Xanh Tokyo & Khát Vọng Chinh Phục Đỉnh Cao Mới (Tập 49)",
     "quote_jp": "",
     "quote_vi": ""
   },
@@ -16,6 +16,15 @@
     "quote_vi": "Nếu tìm được một căn phòng cách ga 5 phút đi bộ và đón nắng tốt, hãy kiểm tra kỹ tiền cọc và tiền lễ trước khi tính toán thu vén chi tiêu gia đình nhé!"
   },
   "episodes": [
+    {
+      "ep": 49,
+      "file": "story/series-01_tap-49_aozora_tokyo.md",
+      "filename": "series-01_tap-49_aozora_tokyo.md",
+      "title_jp": "東京（とうきょう）の青空（あおぞら）と次（つぎ）なる高（たか）みへ（第49話）",
+      "title_vi": "Bầu Trời Xanh Tokyo & Khát Vọng Chinh Phục Đỉnh Cao Mới (Tập 49)",
+      "quote_jp": "",
+      "quote_vi": ""
+    },
     {
       "ep": 48,
       "file": "story/series-01_tap-48_aozora_tokyo.md",
