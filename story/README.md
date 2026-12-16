@@ -90,6 +90,7 @@ graph TD
 | **50** | [**チームワークと信頼（しんらい）の絆（きずな）（第50話）**<br>*(Tinh Thần Đồng Đội & Sợi Dây Gắn Kết Niềm Tin (Tập 50))*](./series-01_tap-50_aozora_tokyo.md) | `〜に相違ない, 〜からこそ, 〜抜く, 〜を契機に` | ✅ Đã phát hành |
 | **51** | [**深夜（しんや）の危機（きき）と問題（もんだい）解決（かいけつ）（第51話）**<br>*(Khủng Hoảng Lúc Nửa Đêm & Bản Lĩnh Xử Lý Sự Cố (Tập 51))*](./series-01_tap-51_aozora_tokyo.md) | `〜ざるを得ない, 〜末に, 〜どころか, 〜一方（で）` | ✅ Đã phát hành |
 | **52** | [**顧客（こきゃく）への提案（ていあん）と共感（きょうかん）の力（ちから）（第52話）**<br>*(Đề Xuất Dự Án & Sức Mạnh Thấu Cảm Khách Hàng (Tập 52))*](./series-01_tap-52_aozora_tokyo.md) | `〜に応えて, 〜を通じて, 〜にほかならない, 〜限り` | ✅ Đã phát hành |
+| **53** | [**失敗（しっぱい）から学（まな）ぶプロフェッショナルの誇（ほこ）り（第53話）**<br>*(Học Hỏi Từ Thất Bại & Niềm Tự Hào Chuyên Nghiệp (Tập 53))*](./series-01_tap-53_aozora_tokyo.md) | `〜まい, 〜てたまらない, 〜のみならず, 〜を込めて` | ✅ Đã phát hành |
 
 ---
 
