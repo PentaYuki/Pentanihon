@@ -1,11 +1,11 @@
 {
-  "total_episodes": 58,
+  "total_episodes": 59,
   "latest_episode": {
-    "ep": 58,
-    "file": "story/series-01_tap-58_aozora_tokyo.md",
-    "filename": "series-01_tap-58_aozora_tokyo.md",
-    "title_jp": "深夜（しんや）の危機（きき）と問題（もんだい）解決（かいけつ）（第58話）",
-    "title_vi": "Khủng Hoảng Lúc Nửa Đêm & Bản Lĩnh Xử Lý Sự Cố (Tập 58)",
+    "ep": 59,
+    "file": "story/series-01_tap-59_aozora_tokyo.md",
+    "filename": "series-01_tap-59_aozora_tokyo.md",
+    "title_jp": "顧客（こきゃく）への提案（ていあん）と共感（きょうかん）の力（ちから）（第59話）",
+    "title_vi": "Đề Xuất Dự Án & Sức Mạnh Thấu Cảm Khách Hàng (Tập 59)",
     "quote_jp": "",
     "quote_vi": ""
   },
@@ -16,6 +16,15 @@
     "quote_vi": "Nếu tìm được một căn phòng cách ga 5 phút đi bộ và đón nắng tốt, hãy kiểm tra kỹ tiền cọc và tiền lễ trước khi tính toán thu vén chi tiêu gia đình nhé!"
   },
   "episodes": [
+    {
+      "ep": 59,
+      "file": "story/series-01_tap-59_aozora_tokyo.md",
+      "filename": "series-01_tap-59_aozora_tokyo.md",
+      "title_jp": "顧客（こきゃく）への提案（ていあん）と共感（きょうかん）の力（ちから）（第59話）",
+      "title_vi": "Đề Xuất Dự Án & Sức Mạnh Thấu Cảm Khách Hàng (Tập 59)",
+      "quote_jp": "",
+      "quote_vi": ""
+    },
     {
       "ep": 58,
       "file": "story/series-01_tap-58_aozora_tokyo.md",
